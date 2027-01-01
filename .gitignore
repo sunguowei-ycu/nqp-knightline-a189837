@@ -1,0 +1,27 @@
+# ---- Build artifacts (the prebuilt Windows binaries in bin/ ARE part of this release) ----
+*.o
+*.obj
+a.out
+qk
+qk_static
+qk128
+qk128_static
+brute_gen
+
+# ---- Checkpoints and large intermediate artifacts ----
+*.ckpt
+*.ckpt.*
+*.sec
+*.dat
+*.dat.idx
+*.gz.tmp
+
+# ---- Logs: only the single archived raw server console log in data/ ----
+*.log
+
+# ---- Temporary files, backups and editor/OS settings ----
+*.bak
+bak_*/
+tmp/
+.vscode/
+.DS_Store

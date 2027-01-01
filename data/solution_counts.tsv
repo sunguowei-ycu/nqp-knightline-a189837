@@ -1,0 +1,24 @@
+n	a_n	source	verification
+1	1	OEIS A189837	public value
+2	2	OEIS A189837	public value
+3	2	OEIS A189837	public value
+4	8	OEIS A189837	public value
+5	12	OEIS A189837	public value
+6	22	OEIS A189837	public value
+7	58	OEIS A189837	public value
+8	276	OEIS A189837	public value
+9	648	OEIS A189837	public value
+10	2304	OEIS A189837	public value
+11	6508	OEIS A189837	public value
+12	24528	OEIS A189837	public value
+13	96402	OEIS A189837	public value
+14	466922	OEIS A189837	public value
+15	2271738	OEIS A189837	public value
+16	13723826	OEIS A189837	public value
+17	76579326	OEIS A189837	public value
+18	512425626	OEIS A189837	public value
+19	3281233020	OEIS A189837	public value
+20	24654941268	OEIS A189837	public value
+21	175398054696	OEIS A189837	public value; level C 64/128-bit agreement (sol, nodes)
+22	1444965468110	this work	agrees with 64-bit implementation in sol and nodes
+23	11595404550308	this work	level E independent recomputation passed (sym=0, same sol, nodes 2.0054x)

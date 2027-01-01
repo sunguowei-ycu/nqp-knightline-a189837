@@ -1,0 +1,9 @@
+# Run from the mac_experiments/ directory: md5sum -c verification/md5_mac.txt
+0a30e1c51423bd781402ab6b3f41722d  README.md
+c4860c9dbb73d425ccff90921eb00951  src/qpar.cpp
+9c992762be59bb59a1f13f04a6421587  bin/qpar_mac_arm64
+be549564101ac2f4aadca660b12a92d9  data/mac_fullknight_n14_n21.tsv
+c84ae6eec835b7debd8d5dfd370faf02  data/mac_fullknight_raw.tsv
+a1477a7838a9b75f8a587ada6c94f532  data/mac_n18_depth.tsv
+97b6c44eb35478c23e6af95ba0644242  data/mac_n18_qk_match.tsv
+faac87058d50836a3fe2c9a3797d5184  data/mac_n18_scaling.tsv

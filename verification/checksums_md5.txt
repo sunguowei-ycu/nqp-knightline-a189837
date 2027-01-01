@@ -1,0 +1,8 @@
+6004318bab9e6a56b299655158a96e10  src/brute_gen.cpp
+51a1ac52104dd100ca53182cd321d03f  src/qk128.cpp
+1590c865bedab6df055971923c3e859d  src/qk.cpp
+8ba447d43f4748449e671e44a56224cb  bin/brute_gen.exe
+82126bab1d672f30aebfa93518a81a95  bin/qk128.exe
+570f1cf4d378a922c0b864725426b4f0  bin/qk.exe
+404fd0a781da1928216c40ef9b844266  data/n23_sym0_server_log_20270101.txt
+ddd43962b5d592f32a409b5389139c4d  data/n23_sym0_result_excerpt.md

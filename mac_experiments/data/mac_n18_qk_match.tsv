@@ -1,0 +1,14 @@
+item	value
+command	DCB=12 DCS=10 ./qpar fullknight 18 psplit G 2
+sol	512425626
+tasks	12283
+nodes	743003388
+Nlow	40812900
+Nup	22997832
+pairs	4420775626
+threads	2
+time_s	29.637
+server_qk_expected_sol	512425626
+server_qk_expected_nodes	743003388
+server_qk_expected_pairs	4420775626
+match	OK (sol/tasks/nodes/Nlow/Nup/pairs 六项全同)

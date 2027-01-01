@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: >-
+  If you use this code or data, please cite this repository and the accompanying
+  paper. Guowei Sun (孙国伟) is the first and corresponding author; Ali Mai (买阿丽)
+  is the second author. Corresponding affiliation: Yuncheng University,
+  Yuncheng 044000, China. Correspondence: sunkanry@163.com.
+type: software
+title: "Programs and results for the knight-line family (rook + nightrider, OEIS A189837) up to n=23"
+abstract: >-
+  C++ implementations and measured data for row bisection with column complementation
+  and stored-table reuse applied to the knight-line family (rook + nightrider /
+  rider[1,2], the fairy-chess piece Waran, OEIS A189837). Reports
+  a(22) = 1444965468110 and a(23) = 11595404550308, extending the OEIS b-file
+  from n=21 to n=23, with 64-bit / 128-bit cross-checks, an independent E-level
+  recomputation with symmetry reduction disabled, and Mac-side supplementary experiments.
+authors:
+  - family-names: "Sun"
+    given-names: "Guowei"
+    alias: "孙国伟"
+    affiliation: "Yuncheng University, Yuncheng 044000, China"
+    email: "sunkanry@163.com"
+  - family-names: "Mai"
+    given-names: "Ali"
+    alias: "买阿丽"
+    affiliation: "Yuncheng University, Yuncheng 044000, China"
+version: "1.0.0"
+date-released: "2027-01-01"
+license: MIT
+repository-code: "https://github.com/sunguowei-ycu/nqp-knightline-a189837"
+keywords:
+  - n-queens
+  - nightrider
+  - Waran
+  - knight-line family
+  - rook plus nightrider
+  - divide-and-conquer
+  - stored-table reuse
+  - bit-parallel backtracking
+  - OEIS A189837
+  - checkpoint verification
+references:
+  - type: generic
+    title: "OEIS A189837: Number of ways to place n nonattacking composite pieces rook + rider[1,2] on an n X n chessboard"
+    url: "https://oeis.org/A189837"
